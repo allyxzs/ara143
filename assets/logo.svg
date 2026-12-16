@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160">
+  <rect width="160" height="160" rx="36" fill="#0a0a0f"/>
+  <text x="80" y="96" text-anchor="middle" font-family="Georgia, serif" font-size="84" font-weight="bold" fill="#a78bfa">?</text>
+  <circle cx="80" cy="70" r="52" fill="none" stroke="#8b5cf6" stroke-width="3" opacity="0.6"/>
+  <text x="80" y="146" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#f5f3ff">ARA 143</text>
+</svg>
